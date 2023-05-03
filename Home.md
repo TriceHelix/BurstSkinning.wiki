@@ -1,1 +1,1 @@
-Welcome to the BurstSkinning wiki!
+[View Documentation](https://tricehelix.github.io/BurstSkinning/)
